@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Mental: Gerenciamento de Banco de Dados</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #e65100; /* Laranja baseado na capa do livro */
+        }
+
+        p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+            width: 95%;
+            max-width: 1600px;
+            overflow: auto;
+        }
+
+        /* Ajuste para centralizar o gráfico */
+        .mermaid {
+            display: flex;
+            justify-content: center;
+            min-width: 800px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Gerenciamento de Banco de Dados</h1>
+        <p>Mapa Mental baseado nas Unidades 1 a 4</p>
+    </header>
+
+    <div class="container">
+        <div class="mermaid">
+            mindmap
+              root((Gerenciamento de<br/>Banco de Dados))
+                
+                %% UNIDADE 1
+                Conceitos Básicos
+                  Definições
+                    Banco de Dados (Coleção de dados)
+                    SGBD (Software gerenciador)
+                  Arquitetura do SGBD
+                    Nível Externo (Visão do Usuário)
+                    Nível Conceitual (Estrutura Lógica)
+                    Nível Interno (Armazenamento Físico)
+                  Modelos de Dados
+                    Modelo Relacional (Tabelas)
+                    Modelo ER (Entidade-Relacionamento)
+                    NoSQL / Semiestruturado
+                  Projeto de BD
+                    Análise de Requisitos
+                    Design Lógico e Físico
+
+                %% UNIDADE 3 (Conceito Teórico)
+                Álgebra Relacional
+                  Operações Unárias
+                    Seleção (Sigma - Filtra linhas)
+                    Projeção (Pi - Seleciona colunas)
+                  Operações de Conjunto
+                    União
+                    Interseção
+                    Diferença
+                  Operações Binárias
+                    Produto Cartesiano (Combinação total)
+                    Junção / Join (Combina tabelas)
+
+                %% UNIDADE 2 (SQL Estrutural)
+                Linguagem SQL
+                  DDL - Definição
+                    CREATE (Criar tabelas/bancos)
+                    ALTER (Modificar estrutura)
+                    DROP (Excluir estruturas)
+                  DML - Manipulação
+                    INSERT (Inserir dados)
+                    UPDATE (Atualizar dados)
+                    DELETE (Remover dados)
+                  Integridade
+                    Primary Key (Identificador único)
+                    Foreign Key (Vínculo entre tabelas)
+
+                %% UNIDADE 4 (Avançado)
+                Consultas e Recursos Avançados
+                  Comando SELECT
+                    Cláusula WHERE
+                    Ordenação (ORDER BY)
+                    Alias (AS)
+                  Funções de Grupo
+                    COUNT (Contagem)
+                    SUM (Soma)
+                    AVG (Média)
+                    MAX / MIN
+                    GROUP BY (Agrupamento)
+                  Subqueries
+                    Consultas aninhadas
+                  Objetos de Banco
+                    Views (Tabelas virtuais/segurança)
+                    Stored Procedures (Rotinas automatizadas)
+                    Triggers (Gatilhos de eventos)
+        </div>
+    </div>
+
+    <!-- Importação da Biblioteca Mermaid.js -->
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ 
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                primaryColor: '#ffcc80',
+                primaryTextColor: '#333',
+                primaryBorderColor: '#e65100',
+                lineColor: '#f57c00',
+                secondaryColor: '#fff3e0',
+                tertiaryColor: '#fff'
+            }
+        });
+    </script>
+
+</body>
+</html>
